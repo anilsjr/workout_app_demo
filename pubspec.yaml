@@ -1,0 +1,258 @@
+name: fitlynx
+description: "FitLynx - Gym & Fitness App"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.4
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+  go_router: ^14.2.1
+  dio: ^5.5.0+1
+  pretty_dio_logger: ^1.4.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^9.2.2
+  flutter_dotenv: ^5.1.0
+  logger: ^2.4.0
+  intl: ^0.19.0
+  gap: ^3.0.1
+  flutter_screenutil: ^5.9.3
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.3.1+1
+  connectivity_plus: ^6.0.3
+  internet_connection_checker_plus: ^2.5.1
+  permission_handler: ^11.3.1
+  fluttertoast: ^8.2.8
+  flutter_local_notifications: ^17.2.1+2
+  timezone: ^0.9.4
+  package_info_plus: ^8.0.0
+  device_info_plus: ^10.1.0
+  image_picker: ^1.1.2
+  file_picker: ^8.0.6
+  url_launcher: ^6.3.0
+  equatable: ^2.0.5
+  collection: ^1.18.0
+  uuid: ^4.4.0
+  google_fonts: ^6.3.1
+  reorderables: ^0.6.0
+  video_player: ^2.11.1
+  bodychart_heatmap: 1.1.0
+  dotlottie_flutter: ^0.1.3
+  lottie: ^3.3.3
+  dotlottie_loader: ^0.0.6
+  vibration: ^3.1.3
+  flutter_animate: ^4.5.2
+  just_audio: ^0.10.4
+  audio_session: ^0.2.1
+  flutter_tts: ^4.2.3
+  wakelock_plus: ^1.3.2
+  confetti: ^0.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.11
+  riverpod_generator: ^2.4.0
+  freezed: ^2.5.2
+  freezed_annotation: ^2.4.1
+  json_serializable: ^6.8.0
+  json_annotation: ^4.9.0
+  flutter_lints: ^3.0.2
+  flutter_launcher_icons: ^0.14.3
+  change_app_package_name: ^1.4.0
+  rename: ^3.0.2
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/images/
+    - assets/icons/
+    - assets/sounds/
+    - assets/exercises/
+    - assets/workout_data/Men/
+    - assets/workout_data/Men/Band/
+    - assets/workout_data/Men/Band/Abs/
+    - assets/workout_data/Men/Band/Arms/
+    - assets/workout_data/Men/Band/Back/
+    - assets/workout_data/Men/Band/Chest/
+    - assets/workout_data/Men/Band/Legs/
+    - assets/workout_data/Men/Band/Shoulders/
+    - assets/workout_data/Men/Barbell/
+    - assets/workout_data/Men/Barbell/Abs/
+    - assets/workout_data/Men/Barbell/Arms/
+    - assets/workout_data/Men/Barbell/Back/
+    - assets/workout_data/Men/Barbell/Chest/
+    - assets/workout_data/Men/Barbell/Legs/
+    - assets/workout_data/Men/Barbell/Shoulders/
+    - assets/workout_data/Men/Bodyweight/
+    - assets/workout_data/Men/Bodyweight/Abs/
+    - assets/workout_data/Men/Bodyweight/Arms and Shoulders/
+    - assets/workout_data/Men/Bodyweight/Back/
+    - assets/workout_data/Men/Bodyweight/Cardio/
+    - assets/workout_data/Men/Bodyweight/Chest/
+    - assets/workout_data/Men/Bodyweight/Legs/
+    - assets/workout_data/Men/Cable Machine/
+    - assets/workout_data/Men/Cable Machine/Abs/
+    - assets/workout_data/Men/Cable Machine/Arms/
+    - assets/workout_data/Men/Cable Machine/Back/
+    - assets/workout_data/Men/Cable Machine/Chest/
+    - assets/workout_data/Men/Cable Machine/Legs/
+    - assets/workout_data/Men/Cable Machine/Shoulders/
+    - assets/workout_data/Men/Dumbbell/
+    - assets/workout_data/Men/Dumbbell/Abs/
+    - assets/workout_data/Men/Dumbbell/Arms/
+    - assets/workout_data/Men/Dumbbell/Back/
+    - assets/workout_data/Men/Dumbbell/Chest/
+    - assets/workout_data/Men/Dumbbell/Legs/
+    - assets/workout_data/Men/Dumbbell/Shoulders/
+    - assets/workout_data/Men/Foam Roller/
+    - assets/workout_data/Men/Foam Roller/Lower Body/
+    - assets/workout_data/Men/Foam Roller/Upper Body/
+    - assets/workout_data/Men/Machines/
+    - assets/workout_data/Men/Machines/Abs/
+    - assets/workout_data/Men/Machines/Arms/
+    - assets/workout_data/Men/Machines/Back/
+    - assets/workout_data/Men/Machines/Cardio/
+    - assets/workout_data/Men/Machines/Chest/
+    - assets/workout_data/Men/Machines/Legs/
+    - assets/workout_data/Men/Machines/Shoulders/
+    - assets/workout_data/Men/Stretching/
+    - assets/workout_data/Men/Stretching/Lower Body/
+    - assets/workout_data/Men/Stretching/Upper Body/
+    - assets/workout_data/Men/TRX/
+    - assets/workout_data/Men/TRX/Abs/
+    - assets/workout_data/Men/TRX/Arms/
+    - assets/workout_data/Men/TRX/Back/
+    - assets/workout_data/Men/TRX/Chest/
+    - assets/workout_data/Men/TRX/Legs/
+    - assets/workout_data/Men/TRX/Shoulders/
+    - assets/workout_data/Women/
+    - assets/workout_data/Women/Band/
+    - assets/workout_data/Women/Band/Abs/
+    - assets/workout_data/Women/Band/Arms/
+    - assets/workout_data/Women/Band/Back/
+    - assets/workout_data/Women/Band/Chest/
+    - assets/workout_data/Women/Band/Legs/
+    - assets/workout_data/Women/Band/Shoulders/
+    - assets/workout_data/Women/Barbell/
+    - assets/workout_data/Women/Barbell/Abs/
+    - assets/workout_data/Women/Barbell/Arms/
+    - assets/workout_data/Women/Barbell/Back/
+    - assets/workout_data/Women/Barbell/Chest/
+    - assets/workout_data/Women/Barbell/Legs/
+    - assets/workout_data/Women/Barbell/Shoulders/
+    - assets/workout_data/Women/Bodyweight/
+    - assets/workout_data/Women/Bodyweight/Abs/
+    - assets/workout_data/Women/Bodyweight/Arms and Shoulders/
+    - assets/workout_data/Women/Bodyweight/Back/
+    - assets/workout_data/Women/Bodyweight/Cardio/
+    - assets/workout_data/Women/Bodyweight/Chest/
+    - assets/workout_data/Women/Bodyweight/Legs/
+    - assets/workout_data/Women/Cable Machine/
+    - assets/workout_data/Women/Cable Machine/Abs/
+    - assets/workout_data/Women/Cable Machine/Arms/
+    - assets/workout_data/Women/Cable Machine/Back/
+    - assets/workout_data/Women/Cable Machine/Chest/
+    - assets/workout_data/Women/Cable Machine/Legs/
+    - assets/workout_data/Women/Cable Machine/Shoulders/
+    - assets/workout_data/Women/Dumbbell/
+    - assets/workout_data/Women/Dumbbell/Abs/
+    - assets/workout_data/Women/Dumbbell/Arms/
+    - assets/workout_data/Women/Dumbbell/Back/
+    - assets/workout_data/Women/Dumbbell/Chest/
+    - assets/workout_data/Women/Dumbbell/Legs/
+    - assets/workout_data/Women/Dumbbell/Shoulders/
+    - assets/workout_data/Women/Foam Roller/
+    - assets/workout_data/Women/Foam Roller/Lower Body/
+    - assets/workout_data/Women/Foam Roller/Upper Body/
+    - assets/workout_data/Women/Machines/
+    - assets/workout_data/Women/Machines/Abs/
+    - assets/workout_data/Women/Machines/Arms and Shoulders/
+    - assets/workout_data/Women/Machines/Back/
+    - assets/workout_data/Women/Machines/Cardio/
+    - assets/workout_data/Women/Machines/Chest/
+    - assets/workout_data/Women/Machines/Legs/
+    - assets/workout_data/Women/Stretching/
+    - assets/workout_data/Women/Stretching/Lower Body/
+    - assets/workout_data/Women/Stretching/Upper Body/
+    - assets/workout_data/Women/TRX/
+    - assets/workout_data/Women/TRX/Abs/
+    - assets/workout_data/Women/TRX/Arms/
+    - assets/workout_data/Women/TRX/Back/
+    - assets/workout_data/Women/TRX/Chest/
+    - assets/workout_data/Women/TRX/Legs/
+    - assets/workout_data/Women/TRX/Shoulders/
+
+
+flutter_native_splash:
+  color: "#090D16"
+  color_dark: "#090D16"
+  image: assets/images/logo.png
+  image_dark: assets/images/logo.png
+  android: true
+  ios: true
+  android_gravity: center
+  ios_content_mode: center
+  fullscreen: false
+  android_12:
+    color: "#090D16"
+    color_dark: "#090D16"
+    image: assets/images/logo.png
+    image_dark: assets/images/logo.png
+    icon_background_color: "#090D16"
+    icon_background_color_dark: "#090D16"
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#0D0D0D"
+  adaptive_icon_foreground: "assets/images/logo.png"
+  web:
+    generate: false
+  windows:
+    generate: false
+  macos:
+    generate: false
+
